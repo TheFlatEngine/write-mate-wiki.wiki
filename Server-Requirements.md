@@ -1,0 +1,12 @@
+- PHP 8.1+
+- MySQL 5.7+ or MariaDB versions 10.5+
+- proc_open Extension
+- Intl PHP Extension
+- OpenSSL PHP Extension
+- PDO PHP Extension
+- Mbstring PHP Extension
+- Tokenizer PHP Extension
+- XML PHP Extension
+- Ctype PHP Extension
+- JSON PHP Extension
+- **Symlink must be enable**
